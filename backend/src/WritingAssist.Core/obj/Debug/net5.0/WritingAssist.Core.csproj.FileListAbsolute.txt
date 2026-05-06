@@ -1,0 +1,12 @@
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/bin/Debug/net5.0/WritingAssist.Core.deps.json
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/bin/Debug/net5.0/WritingAssist.Core.dll
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/bin/Debug/net5.0/ref/WritingAssist.Core.dll
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/bin/Debug/net5.0/WritingAssist.Core.pdb
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/obj/Debug/net5.0/WritingAssist.Core.csproj.AssemblyReference.cache
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/obj/Debug/net5.0/WritingAssist.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/obj/Debug/net5.0/WritingAssist.Core.AssemblyInfoInputs.cache
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/obj/Debug/net5.0/WritingAssist.Core.AssemblyInfo.cs
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/obj/Debug/net5.0/WritingAssist.Core.csproj.CoreCompileInputs.cache
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/obj/Debug/net5.0/WritingAssist.Core.dll
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/obj/Debug/net5.0/ref/WritingAssist.Core.dll
+/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Core/obj/Debug/net5.0/WritingAssist.Core.pdb

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "2BmAYafqUedwbXOIr60AdcBuWLrBxIf8izywMouhym8Ia6p8Y/tbKHVtINUKvQZjxTKdFiYZxNw+unkB4MMx5g==",
+  "success": true,
+  "projectFilePath": "/Users/prush/Desktop/University_Pilots/backend/src/WritingAssist.Api/WritingAssist.Api.csproj",
+  "expectedPackageFiles": [
+    "/Users/prush/.nuget/packages/microsoft.extensions.apidescription.server/3.0.0/microsoft.extensions.apidescription.server.3.0.0.nupkg.sha512",
+    "/Users/prush/.nuget/packages/microsoft.openapi/1.2.3/microsoft.openapi.1.2.3.nupkg.sha512",
+    "/Users/prush/.nuget/packages/swashbuckle.aspnetcore/5.6.3/swashbuckle.aspnetcore.5.6.3.nupkg.sha512",
+    "/Users/prush/.nuget/packages/swashbuckle.aspnetcore.swagger/5.6.3/swashbuckle.aspnetcore.swagger.5.6.3.nupkg.sha512",
+    "/Users/prush/.nuget/packages/swashbuckle.aspnetcore.swaggergen/5.6.3/swashbuckle.aspnetcore.swaggergen.5.6.3.nupkg.sha512",
+    "/Users/prush/.nuget/packages/swashbuckle.aspnetcore.swaggerui/5.6.3/swashbuckle.aspnetcore.swaggerui.5.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}

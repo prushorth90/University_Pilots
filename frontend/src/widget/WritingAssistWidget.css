@@ -1,0 +1,86 @@
+.wa-root {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.wa-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.wa-title {
+  margin: 0;
+}
+
+.wa-meta {
+  opacity: 0.7;
+  font-size: 12px;
+}
+
+.wa-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.wa-card {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.wa-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.wa-textarea {
+  width: 100%;
+  min-height: 280px;
+  resize: vertical;
+}
+
+.wa-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.wa-actions button {
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.wa-suggestion {
+  white-space: pre-wrap;
+  min-height: 280px;
+}
+
+.wa-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.wa-row button {
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.wa-pill {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+@media (max-width: 860px) {
+  .wa-grid {
+    grid-template-columns: 1fr;
+  }
+}
